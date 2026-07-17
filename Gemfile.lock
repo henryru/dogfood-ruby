@@ -1,0 +1,15 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    json (2.2.0)
+    rack (2.0.6)
+
+PLATFORMS
+  ruby
+
+DEPENDENCIES
+  json (= 2.2.0)
+  rack (= 2.0.6)
+
+BUNDLED WITH
+   2.4.10
